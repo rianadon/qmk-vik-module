@@ -12,7 +12,7 @@ Then add a new entry in the `modules` list in your `keymap.json`. If `keymap.jso
 ```json
 {
     "modules": [
-        "rianadon/vik",
+        "rianadon/vik"
     ]
 }
 ```
